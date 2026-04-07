@@ -3,8 +3,8 @@ from telegram.ext import Application, CommandHandler, ContextTypes
 import os
 
 # Railway сам подставит переменные окружения
-BOT_TOKEN = os.environ.get("BOT_TOKEN")
-WEBAPP_URL = os.environ.get("WEBAPP_URL")
+BOT_TOKEN = os.environ.get("8730458924:AAFSQXKDkgBothOc9i8br1mPyWkjX705hMQ")
+WEBAPP_URL = os.environ.get("verbolandia-production.up.railway.app")
 
 
 async def cmd_start(update: Update, ctx: ContextTypes.DEFAULT_TYPE):
