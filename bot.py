@@ -1,8 +1,3 @@
-"""
-Verbolandia — Telegram Bot
-Запускается на Railway как отдельный сервис
-"""
-
 from telegram import Update, InlineKeyboardButton, InlineKeyboardMarkup, WebAppInfo
 from telegram.ext import Application, CommandHandler, ContextTypes
 import os
